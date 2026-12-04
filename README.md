@@ -1,7 +1,6 @@
 # Crypto Market Streaming & Anomaly Detection Platform
 
 [![CI](https://github.com/tanmayee043/crypto-streaming-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/tanmayee043/crypto-streaming-platform/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A real-time pipeline that streams live crypto trades from Binance.US through Kafka, flags unusual price moves and unusually large trades per symbol, stores them in PostgreSQL, and reports which trades are missing using the exchange's trade IDs.
 
