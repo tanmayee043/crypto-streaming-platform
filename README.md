@@ -4,7 +4,7 @@
 
 A real-time pipeline that streams live crypto trades from Binance.US through Kafka, flags unusual price moves and unusually large trades per symbol, stores them in PostgreSQL, and reports which trades are missing using the exchange's trade IDs.
 
-**Status:** runs locally with Docker Compose. It is [not deployed yet](docs/deployment.md), so there is no public demo.
+**Status:** runs locally with Docker Compose.
 
 ![Dashboard replaying the 10 Oct 2025 crash: price chart with anomaly markers and a list of flagged trades](docs/images/dashboard-replay.png)
 
